@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adeglory Food Empire</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">Adeglory Food Empire</div>
+  <button id="menuBtn" class="menu-btn">☰</button>
+  <nav id="nav">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Fresh Meals & Delicious Chicken</h1>
+  <p>Fast delivery • Event catering • Trusted food brand</p>
+  <a href="#order" class="btn">Order Now</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p class="about1">
+    Adeglory Food Empire Limited is a professional food and catering company
+    in Port Harcourt, Rivers State. We deliver quality meals, tasty chicken,
+    and excellent service.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section light">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div>🍚 Rice Dishes</div>
+    <div>🐔 Chicken Specials</div>
+    <div>🎉 Event Catering</div>
+    <div>🚚 Food Delivery</div>
+    <div>🏢 Corporate Orders</div>
+    <div>🎓 Food Training</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+  <h2>Food Gallery</h2>
+
+  <!-- FILTER -->
+  <div class="filter-buttons">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="chicken">Chicken</button>
+    <button data-filter="rice">Rice</button>
+    <button data-filter="others">Others</button>
+  </div>
+
+  <div class="gallery-grid">
+    <!-- Example images (replace later) -->
+    <img src="chikedd.jpg" data-category="chicken" loading="lazy">
+    <img src="ricee.jpg"rice" loading="lazy">
+    <img src="chicked.jpg" data-category="chicken" loading="lazy">
+    <img src="riicee.jpg" data-category="rice" loading="lazy">
+    <img src="soupp.jpg"others" loading="lazy">
+
+
+     <img src="cchikedd.jpg" data-category="chicken" loading="lazy">
+    <img src="fried eice 3.jpg"rice" loading="lazy">
+    <img src="chicked1.jpg" data-category="chicken" loading="lazy">
+    <img src="fried rice 2.jpg" data-category="rice" loading="lazy">
+    <img src="egusi1.jpg"others" loading="lazy">
+
+ <img src="chiked2.jpg" data-category="chicken" loading="lazy">
+    <img src="rice 12.jpg"rice" loading="lazy">
+    <img src="chiked23.jpg" data-category="chicken" loading="lazy">
+    <img src="rice122.jpg" data-category="rice" loading="lazy">
+    <img src="fisher.jpg"others" loading="lazy">
+
+
+
+     <img src="ccccccchiked.jpg" data-category="chicken" loading="lazy">
+    <img src="111rice.jpg"rice" loading="lazy">
+    <img src="cc111cked.jpg" data-category="chicken" loading="lazy">
+    <img src="222rice.jpg" data-category="rice" loading="lazy">
+    <img src="fissge.jpg"others" loading="lazy">
+
+    <!-- DUPLICATE AS MUCH AS YOU WANT (70+) -->
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <span id="closeLightbox">×</span>
+  <img id="lightboxImg">
+</div>
+
+<!-- ORDER FORM (NETLIFY) -->
+<section id="order" class="section light">
+  <h2>Place an Order</h2>
+
+  <form name="food-order" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="food-order">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <textarea name="message" placeholder="Your order details" required></textarea>
+    <button class="btn">Send Order</button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p><strong>Phone:</strong> +234 703 571 1029</p>
+  <p><strong>Email:</strong> foodempire7@gmail.com</p>
+
+  <!-- MAP -->
+  <iframe
+    src="https://www.google.com/maps?q=Port+Harcourt&output=embed"
+    loading="lazy">
+  </iframe>
+</section>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/2347035711029" class="whatsapp-btn">💬</a>
+
+<footer class="footer">
+  <p>© 2026 Adeglory Food Empire Limited</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
